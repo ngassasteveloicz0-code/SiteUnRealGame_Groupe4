@@ -24,4 +24,4 @@ try {
     ]);
 } catch (PDOException $e) {
     exit('Erreur de connexion à la base de données.');
-}
+};

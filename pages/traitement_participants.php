@@ -8,6 +8,9 @@
     </head>
     <body>
         <?php 
+            require_once __DIR__ . '/includes/db.php' ;
+            // ici $pdo pour requete
+                    
             include '../includes/header.php';
             echo $header;
         ?>

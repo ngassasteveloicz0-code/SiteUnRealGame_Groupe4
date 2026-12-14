@@ -1,4 +1,7 @@
 <?php 
+    require_once __DIR__ . '/includes/db.php' ;
+    // ici $pdo pour requete
+    
     $header = '
     <nav>
         <ul class="nav justify-content-center mt-5">

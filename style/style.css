@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap');
+
+:root {
+    --adventure-dark: #151D19;
+    --adventure-green: #26362A;
+    --adventure-gold: #B88A42;
+    --adventure-light: #E8BD70;
+    --adventure-parchment: #EDE8DC;
+    --adventure-text: #292D25;
+    --adventure-brown: #65452F;
+
+    --bs-primary: #B88A42;
+    --bs-success: #26362A;
+    --bs-body-bg: #EDE8DC;
+    --bs-body-color: #292D25;
+}
+
+body {
+    background-color: #EDE8DC;
+    color: #292D25;
+    font-family: Arial, sans-serif;
+}
+
+/* Titres */
+h1, h2, h3 {
+    color: #26362A;
+    font-family: Georgia, serif;
+}
+
+/* Menu */
+.navbar {
+    background-color: #151D19;
+}
+
+.navbar a {
+    color: #E8BD70;
+}
+
+/* Boutons */
+.btn-unreal {
+    background-color: #B88A42;
+    color: white;
+    border: none;
+}
+
+.btn-unreal:hover {
+    background-color: #65452F;
+    color: white;
+}
+
+/* Cartes */
+.card {
+    border-radius: 10px;
+    border: none;
+}
+
+/* Images */
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Pied de page */
+footer {
+    background-color: #151D19;
+    color: white;
+    padding: 25px;
+}
+
+footer a {
+    color: #E8BD70;
+}

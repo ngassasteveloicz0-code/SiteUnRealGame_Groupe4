@@ -1,3 +1,10 @@
+-- =====================================================================
+-- ATTENTION : a lancer UNE SEULE FOIS, a l'installation.
+-- Ce script SUPPRIME la base bdd_unreal_games_groupe4 (DROP DATABASE)
+-- puis la recree : toutes les donnees existantes sont PERDUES.
+-- Pour securiser la base ensuite, lancer 02_bdd_unreal_games_secure.sql
+-- (celui-la peut etre relance sans risque).
+-- =====================================================================
 DROP DATABASE IF EXISTS bdd_unreal_games_groupe4;
 CREATE DATABASE bdd_unreal_games_groupe4
     CHARACTER SET utf8mb4

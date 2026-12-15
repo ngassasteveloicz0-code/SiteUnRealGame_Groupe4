@@ -8,7 +8,7 @@
     </head>
     <body>
         <?php 
-            require_once __DIR__ . '/includes/db.php' ;
+            require_once '../includes/db.php' ;
             // ici $pdo pour requete
             
             include '../includes/header.php';
@@ -19,6 +19,28 @@
             </br>
                 <p>Liste des jeux</p>
             </br>
+
+
+            <?php
+
+
+
+                require_once("../includes/cnx.php");
+                $resultat = $pdo->query('SELECT * FROM participants');
+    
+                // Affichage du nombre de lignes retournées
+                echo "Nombre de personnes : " . $resultat->rowCount();
+                $resultat->closeCursor(); // Fermeture de la requête */
+
+
+
+
+
+
+
+            ?>
+
+
         </article>
 
         <?php

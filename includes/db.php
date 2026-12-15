@@ -23,5 +23,5 @@ try {
         PDO::ATTR_EMULATE_PREPARES   => false,
     ]);
 } catch (PDOException $e) {
-    exit('Erreur de connexion à la base de données.');
+    exit('Erreur de connexion à la base de données.'.$e);
 };

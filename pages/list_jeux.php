@@ -15,9 +15,26 @@
             echo $header;  
             $resultat = $pdo->query('SELECT nom_jeu,theme_jeu,`description` FROM jeux_roles');
         ?>
-
+        
         <main class="container my-4">
         <h1 class="mb-4">Catalogue de jeux de rôle</h1>
+
+
+<!--         <label for="jeux-select">Choisissez un jeu&nbsp;:</label>
+
+        <select name="jeux" id="jeux-select">
+            <option value="">--Veuillez choisir un jeu--</option>
+            <option value="dog">Chien</option>
+            <option value="cat">Chat</option>
+            <option value="hamster">Hamster</option>
+            <option value="parrot">Perroquet</option>
+            <option value="spider">Araignée</option>
+            <option value="goldfish">Poisson rouge</option>
+            
+        </select> -->
+
+
+
         <div class="card p-3">
             <table class="table mb-0">
                 <thead>
@@ -42,10 +59,11 @@
         </div>
         </main>
 
+        <!--Include le footer-->
          <?php
             include '../includes/footer.php';
             echo $footer;
         ?>
-        
+
     </body>
 </html>

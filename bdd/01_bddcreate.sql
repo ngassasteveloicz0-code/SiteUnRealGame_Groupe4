@@ -98,10 +98,4 @@ INSERT INTO jouer (id_participant, id_jeu) VALUES
 (8, 2),
 (9, 12), (9, 10),
 (10, 8),
-(11, 3);
-
-/* -- Premier compte administrateur
--- Login : admin    Mot de passe de test : Admin2026!
--- Le mot de passe est stocké sous forme de hash bcrypt (compatible avec password_verify() en PHP)
-INSERT INTO utilisateurs (login, mot_de_passe, role) VALUES
-('admin', '$2b$12$lf6yciGs8yF2F5PZTfh/n.izxnbSd0dXKkM8twciuXauDn5qGX3GC', 'admin'); */
+(11, 3)
